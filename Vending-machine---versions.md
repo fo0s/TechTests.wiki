@@ -1,3 +1,7 @@
+**v0.1.5**
+- Added some edge case senarios
+- Refactored some of the main code and the test code
+
 **v0.1.4**
 - User can now compare amount inputted against item in json file
 - First successful feature test pass
