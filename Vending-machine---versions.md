@@ -1,4 +1,8 @@
 **v0.1.3**
+- User can now compare amount inputted against item in json file
+- First successful feature test pass
+
+**v0.1.3**
 - Added json reader and parser
 - Added simple product finder
 - That's it for now
