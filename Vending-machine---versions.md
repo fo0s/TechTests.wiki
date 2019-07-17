@@ -1,6 +1,13 @@
-**v0.1.1**
+**v0.1.2**
+- Added first feature test based on the first set of specifications 
+- Created VendingMachine class
+  - When initialised it waits for a data_source
+  - Has  a temporary output value
+- First unit test
+- Added `products_test.json` file in /data. Instead of storing values in arrays ad hashes I'm instead going to go down the storing all values in json file path.
 
-Project Setup  
-Set up Rspec with customised spec_helper.rb  
-Gemfile includes all testing gems that will be initially needed  
+**v0.1.1**  
+- Project Setup  
+- Set up Rspec with customised spec_helper.rb  
+- Gemfile includes all testing gems that will be initially needed  
 
