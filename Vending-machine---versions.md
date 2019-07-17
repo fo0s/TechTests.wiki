@@ -1,3 +1,8 @@
+**v0.1.3**
+- Added json reader and parser
+- Added simple product finder
+- That's it for now
+
 **v0.1.2**
 - Added first feature test based on the first set of specifications 
 - Created VendingMachine class
