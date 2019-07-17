@@ -29,3 +29,11 @@ non-functional requirements. We also evaluate:
 - How idiomatic your ruby code is
 - The OO design of your classes and methods
 - The simplicity of your solution
+
+### Method
+
+-- Methods used
+
+### TDD/BDD
+
+Using the above criteria as MVP's, I used [RSpec](https://rspec.info/) in a [Cucumber](https://en.wikipedia.org/wiki/Cucumber_(software)) kind of way to break the problem down to a more readable kind of way.
