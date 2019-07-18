@@ -32,8 +32,28 @@ non-functional requirements. We also evaluate:
 
 ### Method
 
--- Methods used
+All the vending machine settings are stored in json files contained in /data 
+
+**products.json**  
+`{ 'Water': [ 2, 1 ], 'Snickers': [ 1, 0 ] }`  
+Product : [ price, how many there are ]
+
+The program checks; **(inputted amount) vs (does the item exist)** against the json file.  
+If all goes well you get your item, otherwise a error is returned.
 
 ### TDD/BDD
 
 Using the above criteria as MVP's, I used [RSpec](https://rspec.info/) in a [Cucumber](https://en.wikipedia.org/wiki/Cucumber_(software)) kind of way to break the problem down to a more readable kind of way.
+
+**CURRENT STATUS**
+
+> [Coveralls] Set up the SimpleCov formatter.  
+> [Coveralls] Using SimpleCov's default settings.  
+> ..............  
+> 
+> Finished in 0.02425 seconds (files took 1.63 seconds to load)  
+> 14 examples, 0 failures  
+>
+> [Coveralls] Outside the CI environment, not sending data.  
+>
+> COVERAGE: 100.00% -- 69/69 lines in 3 files  
