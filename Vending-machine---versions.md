@@ -1,5 +1,12 @@
+**v0.2.1**
+- Added second specification as a feature test
+- It checks amounted inputted amount verses item price
+  - Throws an error if not enough
+  - Tells you how much you need in order to get the item
+  - Although item listed as London price it is not to scale
+
 **v0.1.5**
-- Added some edge case senarios
+- Added some edge case scenarios
 - Refactored some of the main code and the test code
 
 **v0.1.4**
