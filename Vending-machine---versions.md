@@ -7,6 +7,7 @@ A lot happened with this one
    This has been done to allow for scalability
 
   - alex then deducts what has been taken from the warehouse
+  - alex is due to get employee of the month
 
 TODO: Vending machine product monitor. Right now assumes all is okie dokie
 
