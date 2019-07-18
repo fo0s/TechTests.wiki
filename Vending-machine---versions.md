@@ -1,4 +1,9 @@
-**0.2.2**
+**v0.2.3**
+- Refactored some code
+- Added edge case feature test
+- Added 2 more condition tests
+
+**v0.2.2**
 - Gives requested item with denominator if too high a number was inputted
 - Friendly output
 
