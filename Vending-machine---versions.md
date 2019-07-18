@@ -1,3 +1,7 @@
+**0.2.2**
+- Gives requested item with denominator if too high a number was inputted
+- Friendly output
+
 **v0.2.1**
 - Added second specification as a feature test
 - It checks amounted inputted amount verses item price
