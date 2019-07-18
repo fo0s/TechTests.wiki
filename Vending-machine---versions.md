@@ -1,4 +1,4 @@
-**v0.3.1**
+**v0.3.1**  
 A lot happened with this one
 - New feature based on the third specification
   - Added a maintenance person (class) to look after the vending machines! Their name is alex... welcome alex!
