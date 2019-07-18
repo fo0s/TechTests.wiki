@@ -1,3 +1,15 @@
+**v0.3.1**
+A lot happened with this one
+- New feature based on the third specification
+  - Added a maintenance person (class) to look after the vending machines! Their name is alex... welcome alex!
+  - alex takes a listing of products from the warehouse (json)
+  - alex gets the prices for the items from the warehouse and adds it to the vending machine.Ad
+   This has been done to allow for scalability
+
+  - alex then deducts what has been taken from the warehouse
+
+TODO: Vending machine product monitor. Right now assumes all is okie dokie
+
 **v0.2.3**
 - Refactored some code
 - Added edge case feature test
