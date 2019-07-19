@@ -32,18 +32,41 @@ non-functional requirements. We also evaluate:
 
 ### Method
 
-All the vending machine settings are stored in json files contained in /data 
+All the vending machine settings are stored in json files contained in /data.
+This was done so that multiple unique 'vending machines' can be created and
+run at the same time. The classes are there to parse the data.
 
-**products.json**  
-`{ 'Water': [ 2, 1 ], 'Snickers': [ 1, 0 ] }`  
-Product : [ price, how many there are ]
+**warehouse.json**
 
-The program checks; **(inputted amount) vs (does the item exist)** against the json file.  
-If all goes well you get your item, otherwise a error is returned.
+`Pretty much the master file. When creating a new vending machine, the products`
+`and settings are extracted from this file. Every time a vending machine is `
+`'topped up', the values for the products decrease. Products don't grow on`
+`trees after all.`
+
+**vending_machine.rb**
+
+`The main file. The user will interact directly with this class.`
+`Checks if input matches what's on offer and acts accordingly.`
+`Inputted amount is compared to product value and friendly`
+`user prompts are triggered.`
+`Pretty uncomplicated and straightforward.`
+
+**maintance_person.rb**
+
+`Every good machine needs a bit of TLC. Introducing alex our maintenance person.`
+`Responsible for transferring products and currency from the warehouse.json file`
+`and keeping track of quantities.`
+
+**change.rb**
+
+`The change converter. Changes whole values into pre assigned values that was given`
+`to us from Cleo... like at the arcades. Works a treat.`
 
 ### TDD/BDD
 
-Using the above criteria as MVP's, I used [RSpec](https://rspec.info/) in a [Cucumber](https://en.wikipedia.org/wiki/Cucumber_(software)) kind of way to break the problem down to a more readable kind of way.
+Using the above criteria as MVP's, I used [RSpec](https://rspec.info/) in a [Cucumber](https://en.wikipedia.org/wiki/Cucumber_(software)) kind of way to break the problem 
+down to a more readable scenarios. I find this helps to plan the project better giving me
+an idea of where I should be headed several steps ahead. 
 
 **CURRENT STATUS**
 
@@ -57,3 +80,13 @@ Using the above criteria as MVP's, I used [RSpec](https://rspec.info/) in a [Cuc
 > [Coveralls] Outside the CI environment, not sending data.  
 
 > COVERAGE: 100.00% -- 120/120 lines in 6 files  
+
+# TODO
+
+1. Everything works as asked. Needs to be tweaked   
+2. Make it interactive. I plan on implementing a simple CSS based Sinatra run
+ERB page. Will make it more usable than the terminal  
+3. Rework some method names to make it more idiomatic
+4. Maybe break up the classes... they are a bit too big at the moment
+5. Maybe put it in a module to make it easier to run
+
