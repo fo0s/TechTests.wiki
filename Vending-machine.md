@@ -47,13 +47,13 @@ Using the above criteria as MVP's, I used [RSpec](https://rspec.info/) in a [Cuc
 
 **CURRENT STATUS**
 
-> [Coveralls] Set up the SimpleCov formatter.  
-> [Coveralls] Using SimpleCov's default settings.  
-> ..............  
-> 
-> Finished in 0.02425 seconds (files took 1.63 seconds to load)  
-> 14 examples, 0 failures  
->
-> [Coveralls] Outside the CI environment, not sending data.  
->
-> COVERAGE: 100.00% -- 69/69 lines in 3 files  
+[Coveralls] Set up the SimpleCov formatter.
+[Coveralls] Using SimpleCov's default settings.
+.......................
+
+Finished in 0.04536 seconds (files took 0.75958 seconds to load)
+23 examples, 0 failures
+
+[Coveralls] Outside the CI environment, not sending data.
+
+COVERAGE: 100.00% -- 120/120 lines in 6 files
