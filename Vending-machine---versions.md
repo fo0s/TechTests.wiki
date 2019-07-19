@@ -1,3 +1,6 @@
+**v0.3.2**
+- Added ChangeConversion class. Returns how much change to give back 
+
 **v0.3.1**  
 A lot happened with this one
 - New feature based on the third specification
